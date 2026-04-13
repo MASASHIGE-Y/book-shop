@@ -1,1 +1,5 @@
-/node_modules
+/node_modulesmain.js
+main.js.map
+main.d.ts
+main.d.ts.map
+node_modules/
